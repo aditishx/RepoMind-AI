@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+/* Clean prose styling for rendered Markdown README preview */
+.markdown-body h1 {
+  @apply text-2xl font-bold text-slate-100 border-b border-slate-800 pb-2 mb-4 mt-2;
+}
+.markdown-body h2 {
+  @apply text-xl font-semibold text-slate-100 border-b border-slate-800/70 pb-1.5 mb-3 mt-6;
+}
+.markdown-body h3 {
+  @apply text-lg font-semibold text-slate-200 mb-2 mt-4;
+}
+.markdown-body p {
+  @apply text-slate-300 leading-relaxed mb-3 text-sm;
+}
+.markdown-body ul {
+  @apply list-disc pl-5 mb-3 space-y-1 text-sm text-slate-300;
+}
+.markdown-body ol {
+  @apply list-decimal pl-5 mb-3 space-y-1 text-sm text-slate-300;
+}
+.markdown-body code {
+  @apply bg-slate-800 text-indigo-300 px-1.5 py-0.5 rounded text-xs font-mono;
+}
+.markdown-body pre {
+  @apply bg-slate-950 border border-slate-800 rounded-lg p-3.5 overflow-x-auto mb-4;
+}
+.markdown-body pre code {
+  @apply bg-transparent p-0 text-slate-200;
+}
+.markdown-body blockquote {
+  @apply border-l-4 border-indigo-500 pl-3 italic text-slate-400 my-3;
+}
+.markdown-body table {
+  @apply w-full text-left border-collapse mb-4 text-xs;
+}
+.markdown-body th,
+.markdown-body td {
+  @apply border border-slate-800 px-3 py-2 text-slate-300;
+}
+.markdown-body th {
+  @apply bg-slate-900 font-semibold text-slate-100;
+}
+.markdown-body a {
+  @apply text-indigo-400 hover:text-indigo-300 underline;
+}
